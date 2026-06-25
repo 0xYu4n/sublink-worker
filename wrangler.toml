@@ -3,9 +3,10 @@ name = "sublink-worker"
 main = "src/worker.jsx"
 compatibility_date = "2024-07-24"
 compatibility_flags = ["nodejs_compat"]
+account_id = "c6dd3660b1cec645d7b43266ff85a18f"
 
 kv_namespaces = [
-  { binding = "SUBLINK_KV", id = "8943789ed0af49659f887fc740d11240" }
+  { binding = "SUBLINK_KV", id = "1aacefc4b0a3402e9f5ea2ad3c7464e1" }
 ]
 
 [assets]
